@@ -14,7 +14,8 @@
 * Parameters:-
     Gender, age, heart rate, O2Sat, temperature, blood pressure, respiration rate, mean arterial pressure, fraction of inspired oxygen, hospital admission time, intensive care unit length of stay.
 
-* ### **Working**
+* ### **Working** 
+    [The architecture of the project](https://drive.google.com/file/d/1cmQH4Ffg2AdxsBmIgRlgdGodf2MWQjEO/view?usp=sharing)
     * To simulate a patient's data, we use a hospital-user to authenticate the websockets, that sends the data of a patient in real-time.
     * The system will check the status of the patient NO_SEPSIS, SEPSIS_PREDICTED, SEVERE_SEPSIS, SEPTIC_SHOCK, CURED
     * begin to monitor the patient’s 7 key features and would display the same data in a graphical format on the website for data analytics and visualization.
